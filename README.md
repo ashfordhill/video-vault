@@ -2,6 +2,7 @@
 
 Collection of videos & commentary.
 
+- [My Favorite JellyKey Spacebar](#my-favorite-jellykey-spacebar)
 - [One Day in the Coldest Village on Earth](#one-day-in-the-coldest-village-on-earth)
 - [Did You Know Sheep's Wool Helps Us Survive Mongolia's Freezing Winters?](#did-you-know-sheeps-wool-helps-us-survive-mongolias-freezing-winters)
 - [Music and Life - Alan Watts](#music-and-life---alan-watts)
@@ -9,6 +10,17 @@ Collection of videos & commentary.
 - [The Paradox at the Heart of AI and Science](#the-paradox-at-the-heart-of-ai-and-science)
   - [Comments](#comments-1)
 
+
+## My Favorite JellyKey Spacebar
+
+I filmed this by hand to show off the tiny pixel art inside the spacebar. The edit smooths out my wobbly pan and keeps it moving at a steady speed. The checkerboard shows where the tabletop was removed.
+
+| Handheld original | Stabilized edit |
+| :---: | :---: |
+| <video src="https://github.com/user-attachments/assets/e92fe8c6-73f8-48e8-bd6c-46940b2231aa" controls></video> | <video src="https://github.com/user-attachments/assets/40241ab5-f299-4776-a7d1-24131bc6510f" controls></video> |
+| [Download MOV](./spacebar.MOV?raw=true) | [Download MP4](./spacebar-preview.mp4?raw=true) |
+
+> I used Astra 6.3 (extra high) for the video edit. It took 98,390 tokens excluding cached input, or 2,178,141 including it.
 
 ## One Day in the Coldest Village on Earth
 
