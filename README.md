@@ -2,10 +2,26 @@
 
 Collection of videos & commentary.
 
+- [One Day in the Coldest Village on Earth](#one-day-in-the-coldest-village-on-earth)
+- [Did You Know Sheep's Wool Helps Us Survive Mongolia's Freezing Winters?](#did-you-know-sheeps-wool-helps-us-survive-mongolias-freezing-winters)
 - [Music and Life - Alan Watts](#music-and-life---alan-watts)
   - [Comments](#comments)
 - [The Paradox at the Heart of AI and Science](#the-paradox-at-the-heart-of-ai-and-science)
   - [Comments](#comments-1)
+
+
+## One Day in the Coldest Village on Earth
+
+<p>
+  <a href="https://www.youtube.com/watch?v=lj5GXZaE7qs"><img src="video-playing-icon.svg" alt="Watch Video" width="200" valign="bottom"><img src="duration-badge-17-34.svg" alt="17:34" height="32" valign="bottom"></a>
+</p>
+
+
+## Did You Know Sheep's Wool Helps Us Survive Mongolia's Freezing Winters?
+
+<p>
+  <a href="https://www.youtube.com/shorts/peAQ4xXNCwk"><img src="video-playing-icon.svg" alt="Watch Video" width="200" valign="bottom"><img src="duration-badge-2-34.svg" alt="2:34" height="32" valign="bottom"></a>
+</p>
 
 
 ## Music and Life - Alan Watts
