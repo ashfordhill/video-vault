@@ -11,16 +11,15 @@ Collection of videos & commentary.
   - [Comments](#comments-1)
 
 
-## My Favorite JellyKey Spacebar
+## My Favorite Spacebar
 
-I filmed this by hand to show off the tiny pixel art inside the spacebar. The edit smooths out my wobbly pan and keeps it moving at a steady speed. The checkerboard shows where the tabletop was removed.
+Filmed this by hand to show off the tiny details of my favorite spacebar from [JellyKey](https://www.jellykey.com/). 1-shot-prompted a video edit to make it super nice.
 
 | Handheld original | Stabilized edit |
 | :---: | :---: |
 | <video src="https://github.com/user-attachments/assets/e92fe8c6-73f8-48e8-bd6c-46940b2231aa" controls></video> | <video src="https://github.com/user-attachments/assets/40241ab5-f299-4776-a7d1-24131bc6510f" controls></video> |
-| [Download MOV](./spacebar.MOV?raw=true) | [Download MP4](./spacebar-preview.mp4?raw=true) |
 
-> I used Astra 6.3 (extra high) for the video edit. It took 98,390 tokens excluding cached input, or 2,178,141 including it.
+> Filmed with iPhone Duo. Astra 6.3 (extra high) for the video edit. 98,390 tokens excluding cached input, 2,178,141 including it.
 
 ## One Day in the Coldest Village on Earth
 
