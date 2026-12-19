@@ -16,6 +16,7 @@ Collection of videos & commentary.
   <a href="https://www.youtube.com/watch?v=lj5GXZaE7qs"><img src="video-playing-icon.svg" alt="Watch Video" width="200" valign="bottom"><img src="duration-badge-17-34.svg" alt="17:34" height="32" valign="bottom"></a>
 </p>
 
+These videos are great reminders of how tough, adaptive and capable human beings can be. Nature is wild.
 
 ## Did You Know Sheep's Wool Helps Us Survive Mongolia's Freezing Winters?
 
@@ -23,6 +24,7 @@ Collection of videos & commentary.
   <a href="https://www.youtube.com/shorts/peAQ4xXNCwk"><img src="video-playing-icon.svg" alt="Watch Video" width="200" valign="bottom"><img src="duration-badge-2-34.svg" alt="2:34" height="32" valign="bottom"></a>
 </p>
 
+So cool to see carefully created products like these.
 
 ## Music and Life - Alan Watts
 
