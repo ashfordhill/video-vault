@@ -13,7 +13,7 @@ Collection of videos & commentary.
 ## One Day in the Coldest Village on Earth
 
 <p>
-  <a href="https://www.youtube.com/watch?v=lj5GXZaE7qs"><img src="video-playing-icon.svg" alt="Watch Video" width="200" valign="bottom"><img src="duration-badge-17-34.svg" alt="17:34" height="32" valign="bottom"></a>
+  <a href="https://www.youtube.com/watch?v=lj5GXZaE7qs"><img src="https://i.ytimg.com/vi/lj5GXZaE7qs/mqdefault.jpg" alt="Watch Video" width="240" valign="bottom"><img src="duration-badge-17-34.svg" alt="17:34" height="32" valign="bottom"></a>
 </p>
 
 These videos are great reminders of how tough, adaptive and capable human beings can be. Nature is wild.
@@ -21,7 +21,7 @@ These videos are great reminders of how tough, adaptive and capable human beings
 ## Did You Know Sheep's Wool Helps Us Survive Mongolia's Freezing Winters?
 
 <p>
-  <a href="https://www.youtube.com/shorts/peAQ4xXNCwk"><img src="video-playing-icon.svg" alt="Watch Video" width="200" valign="bottom"><img src="duration-badge-2-34.svg" alt="2:34" height="32" valign="bottom"></a>
+  <a href="https://www.youtube.com/shorts/peAQ4xXNCwk"><img src="https://i.ytimg.com/vi/peAQ4xXNCwk/mqdefault.jpg" alt="Watch Video" width="240" valign="bottom"><img src="duration-badge-2-34.svg" alt="2:34" height="32" valign="bottom"></a>
 </p>
 
 So cool to see carefully created products like these.
@@ -29,7 +29,7 @@ So cool to see carefully created products like these.
 ## Music and Life - Alan Watts
 
 <p>
-  <a href="https://www.youtube.com/watch?v=ERbvKrH-GC4"><img src="video-playing-icon.svg" alt="Watch Video" width="200" valign="bottom"><img src="duration-badge-2-23.svg" alt="2:23" height="32" valign="bottom"></a>
+  <a href="https://www.youtube.com/watch?v=ERbvKrH-GC4"><img src="https://i.ytimg.com/vi/ERbvKrH-GC4/mqdefault.jpg" alt="Watch Video" width="240" valign="bottom"><img src="duration-badge-2-23.svg" alt="2:23" height="32" valign="bottom"></a>
 </p>
 
 ### Comments
@@ -42,7 +42,7 @@ I watched this video a long time ago and it really stuck with me. I don't always
 ## The Paradox at the Heart of AI and Science
 
 <p>
-  <a href="https://www.youtube.com/watch?v=svl_1upFpQo"><img src="video-playing-icon.svg" alt="Watch Video" width="200" valign="bottom"><img src="duration-badge.svg" alt="30:11" height="32" valign="bottom"></a>
+  <a href="https://www.youtube.com/watch?v=svl_1upFpQo"><img src="https://i.ytimg.com/vi/svl_1upFpQo/mqdefault.jpg" alt="Watch Video" width="240" valign="bottom"><img src="duration-badge.svg" alt="30:11" height="32" valign="bottom"></a>
 </p>
 
 ### Comments
